@@ -31,6 +31,10 @@ When you *run* the container in *detached* mode, we cause the container to run i
 Also note, use `--network [YOUR NETWORK]` if you wish to attach to a custom network in your Podman configuration.  You may need to do this to avoid conflicts with overlapping subnets.  In the following I have setup a small subnet in the Class-C range of addresses and named it as such.  Omit this line if you wish to use the default network `podman`.
 
 ```shell
+podman network create --subnet 192.168.180.0/23 class-c
+```
+
+```shell
 podman run --name kali --hostname podman \
   --interactive --tty --detach \
   --network class-c \
