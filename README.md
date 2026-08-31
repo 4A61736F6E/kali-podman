@@ -12,6 +12,8 @@ This step builds a container image named `kali`.  THis may be confusing (`kali`)
 
 ```shell
 export IMAGE_TAG=2025.07
+#or
+export IMAGE_TAG=`date '+%Y.%m'`
 
 podman machine start
 
